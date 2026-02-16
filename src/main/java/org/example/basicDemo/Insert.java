@@ -1,4 +1,4 @@
-package org.example;
+package org.example.basicDemo;
 
 import org.example.connection.DataBaseConnection;
 

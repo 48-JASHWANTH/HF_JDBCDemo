@@ -1,4 +1,4 @@
-package org.example;
+package org.example.basicDemo;
 
 import org.example.connection.DataBaseConnection;
 
@@ -6,7 +6,6 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.util.Scanner;
 
 public class Select {
     public static void main(String[] args){
